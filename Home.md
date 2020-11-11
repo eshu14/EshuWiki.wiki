@@ -17,7 +17,7 @@ As an example: Each development team member that works on a story will have an a
 **Continuous Delivery** means you build software in such a way that it is ready to be released to production at any time.
 **Continuous Integrations** means to integrate, build and test code in Dev or Test or both environments. This enables Continuous Delivery to be ready to be released into production at any time.  CI means members of a Dev or automation test team integrate their work frequently at the most daily. Each integration is verified by an automation build and test to detect errors as quickly as  possible. 
 **Continuous Deployment** means that that every change goes through the pipeline and automatically into production.
-## Continuous Integration explained
+### Continuous Integration explained
 * A feature to be introduced
 * Developer gets a local copy of the repository
 * Makes the changes
