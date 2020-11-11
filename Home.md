@@ -32,7 +32,15 @@ For eg, in a production build system, we might want to
 	- perform style of coverage analysis
 	- coalesce the output of several projects into a single artefact
 	- publish the artifacts to a publicly accessible location.
+
 In order to do this, we create a Build System that can be shared across all the projects. We have a few basic principles that will help create a high quality build system
 1.	The build system should have a very few environmental dependencies.
 2.	The build system should not be dependent on a continuous integration server.
-3.	The build system should 
+3.	The build system should do all the right things out of the box
+4.	The build system should be extensible and flexible.
+
+## How is build set up
+**Build definition** -  defines a sequence of steps to execute in order to get the required artefacts used to deploy, test and run our code in production. This is a template that we will use to run our build over and over again. 
+**Build tasks**– takes some input and produces an output
+_Build agent_ – takes the information and executes the tasks in the sequence defined
+
