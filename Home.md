@@ -39,14 +39,14 @@ In order to do this, we create a Build System that can be shared across all the 
 3.	The build system should do all the right things out of the box
 4.	The build system should be extensible and flexible.
 
-## How is build set up
+### How is build set up
 _Build definition_ -  defines a sequence of steps to execute in order to get the required artefacts used to deploy, test and run our code in production. This is a template that we will use to run our build over and over again.
 
 _Build tasks_– takes some input and produces an output
 
 _Build agent_ – takes the information and executes the tasks in the sequence defined
 
-## Build Infrastructure
+### Build Infrastructure
 _Agents and pipelines_
 
 Hosted build agent- provided by MS which is paid per min of usage. Every account has free build mins. Can buy additional mins- 2 options.
@@ -57,7 +57,7 @@ Buy hosted pipelines. Hosted pipelines have unlimited mins for one concurrent bu
 Download the agent software and register with Azure devops
 Every custom agent comes with custom pipeline. Default has a free pipeline . if needed more, need to buy.
 
-## Build Security
+### Build Security
 
 Need to manage the security of the build.
 Agent is a process that runs the build on the machine. Agent is cross platform and downloadable package. Downloaded agent need to run the configuration process. This will register the agent with azure dev ops server or cloud server. Need to provide a pool name when configuring agent. Agent pools are virtual concepts. There are 2 pools in Azure devops. Default pool and hosted pool by MS. Microsoft manages these pools and is accessible to all the users.  
