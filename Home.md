@@ -18,11 +18,11 @@ As an example: Each development team member that works on a story will have an a
 **Continuous Integrations** means to integrate, build and test code in Dev or Test or both environments. This enables Continuous Delivery to be ready to be released into production at any time.  CI means members of a Dev or automation test team integrate their work frequently at the most daily. Each integration is verified by an automation build and test to detect errors as quickly as  possible. 
 **Continuous Deployment** means that that every change goes through the pipeline and automatically into production.
 ## Continuous Integration explained
-•	A feature to be introduced
-•	Developer gets a local copy of the repository
-•	Makes the changes
-•	Builds and runs in the local system
-•	When all good. Either commit it. Now if we have more than one developer have made different changes to the repository, our developer first updates his working copy with their changes and then rebuilds and tests. If no conflict or error found, then commit and update the repository. However our developer commit is not completed. When commited to the repo, we build again on an integration machine. When this build succeeds we can say that the changes are done. This integration  build can be executed manually or automatically. 
+* A feature to be introduced
+* Developer gets a local copy of the repository
+* Makes the changes
+* Builds and runs in the local system
+* When all good. Commit it. Now if we have more than one developer have made different changes to the repository, our developer first updates his working copy with their changes and then rebuilds and tests. If no conflict or error found, then commit and update the repository. However our developer commit is not completed. When commited to the repo, we build again on an integration machine. When this build succeeds we can say that the changes are done. This integration  build can be executed manually or automatically. 
 ## What is Build
 Software build tools are used to automate the creation of executable applications from source code. They script or automate a variety of tasks, such as downloading dependencies, compiling and packaging code, running tests, and deployment.
 In simple term, A build system is a simple functional program that takes code as input and produces deployable software as output. The most important function of a build system is to compile source code. However, we often want to do more than that as part of the build process.
