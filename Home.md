@@ -1,12 +1,4 @@
 Welcome to the EshuWiki wiki!
-Contents
-Definition of Done	1
-Who Defines Definition of Done in Scrum	1
-When is the right time for creating DOD	1
-Why DOD	1
-Definition of Done VS Acceptance Criteria	1
-Continuous Delivery, Continuous Integration and Continuous Deployment	1
-Continuous Integration explained	2
 
 ## Definition of Done
 The ‘Definition of Done is usually a checklist of all the work that the team needs to do before it can call the  product increment as DONE. The DOD will vary across organisations, and it may also differ within the organisation across different teams. 
