@@ -46,3 +46,17 @@ _Build tasks_– takes some input and produces an output
 
 _Build agent_ – takes the information and executes the tasks in the sequence defined
 
+## Build Infrastructure
+_Agents and pipelines_
+Hosted build agent- provided by MS which is paid per min of usage. Every account has free build mins. Can buy additional mins- 2 options.
+1st option
+Buy additional build mins 
+Buy hosted pipelines. Hosted pipelines have unlimited mins for one concurrent build. Reason called pipelines because the agents are also used for release management. Both build and release are together continuous delivery.
+2nd option – custom build agents – can be used for release pipeline. 
+Download the agent software and register with Azure devops
+ Every custom agent comes with custome pipeline. Default has a free pipeline . if needed more, need to buy.
+## Build Security
+Need to manage the security of the build.
+Agent is a process that runs the build on the machine. Agent is cross platform and downloadable package. Downloaded agent need to run the configuration process. This will register the agent with azure dev ops server or cloud server. Need to provide a pool name when configuring agent. Agent pools are virtual cocepts. There are 2 pools in Azure devops. Default pool and hosted pool by MS. Microsoft manages these pools and is accessible to all the users.  
+Agent pools are exposed to the projects via agent queues.
+We can restrict who can queue the build on a pool.
