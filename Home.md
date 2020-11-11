@@ -41,6 +41,8 @@ In order to do this, we create a Build System that can be shared across all the 
 
 ## How is build set up
 _Build definition_ -  defines a sequence of steps to execute in order to get the required artefacts used to deploy, test and run our code in production. This is a template that we will use to run our build over and over again.
+
 _Build tasks_– takes some input and produces an output
+
 _Build agent_ – takes the information and executes the tasks in the sequence defined
 
