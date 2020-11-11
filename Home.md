@@ -40,7 +40,7 @@ In order to do this, we create a Build System that can be shared across all the 
 4.	The build system should be extensible and flexible.
 
 ## How is build set up
-**Build definition** -  defines a sequence of steps to execute in order to get the required artefacts used to deploy, test and run our code in production. This is a template that we will use to run our build over and over again. 
-**Build tasks**– takes some input and produces an output
+**Build definition** -  defines a sequence of steps to execute in order to get the required artefacts used to deploy, test and run our code in production. This is a template that we will use to run our build over and over again.</br> 
+**Build tasks**– takes some input and produces an output</n>
 _Build agent_ – takes the information and executes the tasks in the sequence defined
 
